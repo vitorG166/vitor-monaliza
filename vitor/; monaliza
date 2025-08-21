@@ -1,0 +1,30 @@
+function setup() {
+  createCanvas(400, 400);
+}
+ let olhoX;  
+ let olhoY;
+
+function draw() {
+  background("#FFFFFFA0");
+  fill("#91837E")
+  circle(200,220,200); // rosto
+   fill("#5F43433)")
+  circle(150,150,90); // olho esquerdo
+  circle(250,150,90); // olho direito
+  line(150,251,250,250); // boca
+  fill("rgb(88,54,54)")
+  triangle(200,180,170,220,220,220); // nariz
+  line(103,90,178,113); // sobrancelha esquerda
+  line(280,90,210,113); // sobrancelha direita
+ // circle(100,150,10); // pupila esquerda
+ // circle(300,150,10); //  pupila direita
+  
+  olhoX = map(mouseX,0,400,130,170);
+  olhoY = map(mouseY,0,400,130,170);
+  
+  circle(olhoX,olhoY,10); // nova pupila esquerda
+  circle(olhoX +100,olhoY,10); // nova pupila direita
+  if(mouseIsPressed){
+    console.log(mouseX,mouseY);
+     }
+} 
